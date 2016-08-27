@@ -18,48 +18,47 @@ Test whether the player is working properly:
 
 4) Make the openhome-player start at boot compliments of axel at openhome forum ([openhome-forum](http://forums.openhome.org/showthread.php?tid=1443&pid=3147#pid3147):
 
-     sudo nano /etc/systemd/system/oh.service
+    sudo nano /etc/systemd/system/oh.service
 
 Paste the following text:
 
-     [Unit]
-     Description=OpenHome Player
-     After=network.target
-     
-     [Service]
-     User=pi
-     ExecStart=-/usr/bin/openhome-player > /dev/null 2>&1
-     # ExecStart=/etc/init.d/ohplayer start
-     # ExecStop=/etc/init.d/ohplayer stop
-     Restart=on-failure
-     
-     [Install]
-     WantedBy=multi-user.target
-     Alias=openhomeplayer.service
+    [Unit]
+    Description=OpenHome Player
+    After=network.target
+    
+    [Service]
+    User=pi
+    ExecStart=-/usr/bin/openhome-player > /dev/null 2>&1
+    # ExecStart=/etc/init.d/ohplayer start
+    # ExecStop=/etc/init.d/ohplayer stop
+    Restart=on-failure
+    
+    [Install]
+    WantedBy=multi-user.target
+    Alias=openhomeplayer.service
 
 load/init service
 
-     pi@raspberrypi:~ $ sudo systemctl daemon-reload
-
+    pi@raspberrypi:~ $ sudo systemctl daemon-reload
 
 start service
 
-     pi@raspberrypi:~ $ sudo systemctl start oh.service
+    pi@raspberrypi:~ $ sudo systemctl start oh.service
 
 enable service to survive reboot
 
-     pi@raspberrypi:~ $ sudo systemctl enable oh.service
+    pi@raspberrypi:~ $ sudo systemctl enable oh.service
 
 check current state
 
-     pi@raspberrypi:~ $ sudo systemctl status oh.service
+    pi@raspberrypi:~ $ sudo systemctl status oh.service
 
 You should see something like this:
 
-     ● oh.service - OpenHome Player
-     Loaded: loaded (/etc/systemd/system/oh.service; enabled)
-     Active: active (running) since Fri 2016-07-01 11:11:08 CEST; 6min ago
-     Main PID: 718 (openhome-player)
-     CGroup: /system.slice/oh.service
-     └─718 /usr/bin/openhome-player > /dev/null 2>&1
+    ● oh.service - OpenHome Player
+    Loaded: loaded (/etc/systemd/system/oh.service; enabled)
+    Active: active (running) since Fri 2016-07-01 11:11:08 CEST; 6min ago
+    Main PID: 718 (openhome-player)
+    CGroup: /system.slice/oh.service
+    └─718 /usr/bin/openhome-player > /dev/null 2>&1
 
