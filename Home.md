@@ -14,7 +14,7 @@ To install the open home-player on a Raspberry Pi, follow the steps below:
 
 Test whether the player is working properly:
 
-     openhome-player
+    openhome-player
 
 4) Make the openhome-player start at boot compliments of axel at openhome forum ([openhome-forum](http://forums.openhome.org/showthread.php?tid=1443&pid=3147#pid3147):
 
