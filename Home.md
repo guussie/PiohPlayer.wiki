@@ -10,7 +10,7 @@ To install the open home-player on a Raspberry Pi, follow the steps below:
 
 3) Install the open home-player:
 
-`wget http://builds.openhome.org/releases/openhome/piheadless.sh`
+    wget http://builds.openhome.org/releases/openhome/piheadless.sh
 
 Test whether the player is working properly:
 
