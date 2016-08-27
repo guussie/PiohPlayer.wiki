@@ -17,6 +17,8 @@ Bring the software up to date and reboot:
 3) Install the openhome-player:
 
     wget http://builds.openhome.org/releases/openhome/piheadless.sh
+    sudo chmod +x piheadless.sh
+    ./piheadless.sh
 
 Test whether the player is working properly:
 
