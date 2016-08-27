@@ -28,7 +28,7 @@ Paste the following text:
     
     [Service]
     User=pi
-    ExecStart=-/usr/bin/openhome-player > /dev/null 2>&1
+    ExecStart=-/usr/bin/openhome-player
     # ExecStart=/etc/init.d/ohplayer start
     # ExecStop=/etc/init.d/ohplayer stop
     Restart=on-failure
@@ -60,5 +60,11 @@ You should see something like this:
     Active: active (running) since Fri 2016-07-01 11:11:08 CEST; 6min ago
     Main PID: 718 (openhome-player)
     CGroup: /system.slice/oh.service
-    └─718 /usr/bin/openhome-player > /dev/null 2>&1
+    └─718 /usr/bin/openhome-player
+
+Now do a final update of your Raspberry Pi and reboot:
+
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo reboot
 
