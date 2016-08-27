@@ -6,9 +6,15 @@ To install the open home-player on a Raspberry Pi, follow the steps below:
 
 1) Install Debian Jessie on your Raspberry pi. Instructions can be found here: [install Debian on a Raspberry Pi](https://github.com/guussie/PiDS/wiki/06.-Building-the-software). Then access you Raspberry Pi through ssh.
 
+Bring the software up to date and reboot:
+
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo reboot
+
 2) In case you are using a DAC, get the DAC going by following the instructions here: [making the DAC work](https://github.com/guussie/PiDS/wiki/09.-How-to-make-various-DACs-work).
 
-3) Install the open home-player:
+3) Install the openhome-player:
 
     wget http://builds.openhome.org/releases/openhome/piheadless.sh
 
@@ -16,7 +22,7 @@ Test whether the player is working properly:
 
     openhome-player
 
-4) Make the openhome-player start at boot compliments of axel at openhome forum ([openhome-forum](http://forums.openhome.org/showthread.php?tid=1443&pid=3147#pid3147):
+4) Make the openhome-player start at boot (compliments of axelk at openhome forum ([openhome-forum](http://forums.openhome.org/showthread.php?tid=1443&pid=3147#pid3147)):
 
     sudo nano /etc/systemd/system/oh.service
 
