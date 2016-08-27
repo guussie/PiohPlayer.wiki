@@ -22,7 +22,7 @@ Test whether the player is working properly:
 
     openhome-player
 
-4) Make the openhome-player start at boot (compliments of axelk at openhome forum ([openhome-forum](http://forums.openhome.org/showthread.php?tid=1443&pid=3147#pid3147)):
+4) Make the openhome-player start at boot (compliments of axelk at openhome forum ([openhome-forum](http://forums.openhome.org/showthread.php?tid=1443&pid=3147#pid3147))):
 
     sudo nano /etc/systemd/system/oh.service
 
